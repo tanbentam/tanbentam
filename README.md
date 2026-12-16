@@ -19,7 +19,7 @@ Decoupled SPA + REST API with role-based access (Admin / Manager / Student). I l
 HR Kanban dashboard, candidate portal, and automated email flows. CV scoring combines a hard filter with semantic matching and falls back from Gemini to a local Ollama model, to limit LLM hallucinations.
 **Stack:** Python · FastAPI · SQLAlchemy · MySQL · Bootstrap 5 · Gemini API · Ollama · Sentence-Transformers
 
-### ✈️ [TravelApp]([https://github.com/tanbentam/REPO-NAME)](https://github.com/tanbentam/DotNet_N04_K17_NHOM12]): multi-role tourism and booking system
+### ✈️ [TravelApp]([https://github.com/tanbentam/DotNet_N04_K17_NHOM12]): multi-role tourism and booking system
 Desktop app with three roles (User / TourGuide / Admin), built with MVVM, the Repository pattern, and dependency injection. Includes booking, dynamic pricing, refunds, and salted PBKDF2 password hashing.
 **Stack:** C# · .NET Framework · WPF · Entity Framework 6 · MySQL · MSTest
 
